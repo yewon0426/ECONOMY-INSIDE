@@ -1,0 +1,99 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Bricolage Grotesque', 'Noto Sans KR', sans-serif;
+    --font-body: 'Noto Sans KR', sans-serif;
+    --font-mono: 'JetBrains Mono', monospace;
+  }
+
+  html,
+  body {
+    font-family: var(--font-body);
+    background-color: #FFF5DF;
+    color: #222222;
+    word-break: keep-all;
+    overflow-wrap: break-word;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+}
+
+.font-mono-num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.nb-card {
+  border: 3px solid #222222;
+  box-shadow: 5px 5px 0px #222222;
+}
+
+.nb-card-sm {
+  border: 2.5px solid #222222;
+  box-shadow: 3px 3px 0px #222222;
+}
+
+.nb-btn {
+  border: 2.5px solid #222222;
+  box-shadow: 3px 3px 0px #222222;
+  transition: transform 140ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 140ms cubic-bezier(0.16, 1, 0.3, 1), background-color 140ms ease;
+}
+
+.nb-btn:hover:not(:disabled) {
+  transform: translate(-1px, -1px);
+  box-shadow: 4px 4px 0px #222222;
+}
+
+.nb-btn:active:not(:disabled) {
+  transform: translate(2px, 2px);
+  box-shadow: 1px 1px 0px #222222;
+}
+
+.nb-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+/* Range input styling for smartboard touch friendliness */
+input[type="range"].nb-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 12px;
+  background: #FFF5DF;
+  border: 2.5px solid #222222;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+input[type="range"].nb-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: #222222;
+  border: 3px solid #FFF5DF;
+  box-shadow: 0 0 0 2px #222222;
+  cursor: pointer;
+}
+
+input[type="range"].nb-slider::-moz-range-thumb {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: #222222;
+  border: 3px solid #FFF5DF;
+  box-shadow: 0 0 0 2px #222222;
+  cursor: pointer;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

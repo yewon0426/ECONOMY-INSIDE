@@ -1,0 +1,6 @@
+{
+  "name": "ECONOMY INSIDE",
+  "description": "교과서 밖, 진짜 경제 이야기. 고등학교 1학년 통합사회2 방과후 수업을 위한 인터랙티브 경제 교양 웹앱",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
